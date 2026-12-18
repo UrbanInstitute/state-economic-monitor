@@ -1,13 +1,13 @@
 [
     {
-        "endDate": "2026-10-01",
+        "endDate": "2026-11-01",
         "indicator": "unemployment_rate",
         "states": [
             "US",
             "SD",
             "DC"
         ],
-        "text": "State unemployment rates in Oct. 2026 ranged from 2% in SD to 5.4% in DC.",
+        "text": "State unemployment rates in Nov. 2026 ranged from 2% in SD to 5.2% in DC.",
         "unit": "raw"
     },
     {
@@ -33,25 +33,25 @@
         "unit": "change"
     },
     {
-        "endDate": "2026-10-01",
+        "endDate": "2026-11-01",
         "indicator": "weekly_earnings",
         "states": [
             "US",
-            "WA",
-            "MS"
+            "MS",
+            "WA"
         ],
-        "text": "Among states, Oct. 2026 average weekly earnings ranged from MS\u2019s $1,027 to WA\u2019s $1,529.",
+        "text": "Among states, Nov. 2026 average weekly earnings ranged from MS\u2019s $1,038 to WA\u2019s $1,571.",
         "unit": "raw"
     },
     {
-        "endDate": "2026-10-01",
+        "endDate": "2026-11-01",
         "indicator": "federal_public_employment",
-        "startDate": "1996-10-01",
+        "startDate": "1990-01-01",
         "states": [
             "US",
             "IL"
         ],
-        "text": "In Oct. 2026, federal employment in 4 states (CO, IL, KY, NM) and DC was at a 3-decade low.",
+        "text": "In Nov. 2026, federal public jobs in 7 states and DC was at its lowest in 30+ years.",
         "unit": "raw"
     },
     {
@@ -66,14 +66,14 @@
         "unit": "raw"
     },
     {
-        "endDate": "2026-10-01",
+        "endDate": "2026-11-01",
         "indicator": "manufacturing_employment",
         "states": [
             "US",
             "NE",
             "HI"
         ],
-        "text": "In Oct. 2026, manufacturing jobs fell year-over-year in 16 states.",
+        "text": "In Nov. 2026, manufacturing jobs fell year-over-year in 18 states.",
         "unit": "change"
     },
     {
