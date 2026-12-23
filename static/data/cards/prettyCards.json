@@ -12,6 +12,17 @@
     },
     {
         "endDate": "2026-07-01",
+        "indicator": "state_gdp",
+        "states": [
+            "US",
+            "DC",
+            "NY"
+        ],
+        "text": "Q3 2026 state GDP growth over the year ranged from -0.1% in DC to 4.3% in NY.",
+        "unit": "change"
+    },
+    {
+        "endDate": "2026-07-01",
         "indicator": "house_price_index",
         "states": [
             "US",
@@ -19,17 +30,6 @@
             "AK"
         ],
         "text": "In Q3 2026, house price growth ranged from -4.2% in DC to 8.2% in AK.",
-        "unit": "change"
-    },
-    {
-        "endDate": "2026-04-01",
-        "indicator": "state_gdp",
-        "states": [
-            "US",
-            "DC",
-            "NY"
-        ],
-        "text": "Q2 2026 state GDP growth over the year ranged from -2.1% in DC to 4.6% in NY.",
         "unit": "change"
     },
     {
@@ -55,14 +55,14 @@
         "unit": "raw"
     },
     {
-        "endDate": "2026-04-01",
+        "endDate": "2026-07-01",
         "indicator": "accommodation_and_food_services_state_gdp",
         "startDate": "2019-01-01",
         "states": [
             "US",
-            "HI"
+            "OR"
         ],
-        "text": "Q2 2026 accommodation and food services GDP was below 2019 levels in HI and 17 other states.",
+        "text": "Q3 2026 accommodation and food services GDP was below 2019 levels in OR and 16 other states.",
         "unit": "raw"
     },
     {
@@ -77,14 +77,14 @@
         "unit": "change"
     },
     {
-        "endDate": "2026-04-01",
+        "endDate": "2026-07-01",
         "indicator": "retail_trade_state_gdp",
         "states": [
             "US",
-            "AL",
-            "MO"
+            "MO",
+            "WA"
         ],
-        "text": "Just two states saw retail GDP grow 1% or more between Q2 2025 and Q2 2026: AL and MO.",
+        "text": "Just two states saw retail GDP grow between Q3 2025 and Q3 2026: MO and WA.",
         "unit": "change"
     }
 ]
